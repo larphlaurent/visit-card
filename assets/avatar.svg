@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-labelledby="avatar-title avatar-desc">
+  <title id="avatar-title">Монограмма с инициалами «ЯА»</title>
+  <desc id="avatar-desc">Бумажная карточка с тёплой рамкой и инициалами Ярослава Андреева</desc>
+  <rect width="480" height="600" fill="#efe7d8"/>
+  <rect x="20" y="20" width="440" height="560" fill="none" stroke="#b5431b" stroke-width="2"/>
+  <line x1="20" y1="472" x2="460" y2="472" stroke="#b5431b" stroke-width="1"/>
+  <text x="240" y="332" text-anchor="middle" fill="#17150f"
+        font-family="Georgia, 'Times New Roman', serif" font-size="196" letter-spacing="6">ЯА</text>
+  <text x="240" y="524" text-anchor="middle" fill="#b5431b"
+        font-family="ui-monospace, Menlo, Consolas, monospace" font-size="21" letter-spacing="7">BACKEND</text>
+</svg>
